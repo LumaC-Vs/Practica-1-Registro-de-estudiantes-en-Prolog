@@ -1,0 +1,22 @@
+{
+    "sourceFile": "University.txt",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1774218411986,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1774225083164,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,10 +1,11 @@\n 1234567,Juan Perez,08:30,15:45\r\n-7654321,Maria Lopez,09:00,16:30\r\n+7654321,Maria Lopez,09:0,16:30\r\n 9876543,Carlos Garcia,07:45,14:20\r\n-4567890,Ana Martinez,10:00,17:00\r\n-3456789,Luis Rodriguez,08:00,13:45\r\n-6543210,Sofia Hernandez,09:30,15:00\r\n-2345678,Andres Torres,11:00,18:30\r\n-8901234,Valentina Diaz,07:30,14:00\r\n+4567890,Ana Martinez,10:0,17:0\r\n\\ No newline at end of file\n+3456789,Luis Rodriguez,08:0,13:45\r\n+6543210,Sofia Hernandez,09:30,15:0\r\n+2345678,Andres Torres,11:0,18:30\r\n+8901234,Valentina Diaz,07:30,14:0\r\n 5432109,Sebastian Reyes,10:30,16:45\r\n-1098765,Camila Vargas,08:15,\n+1098765,Camila Vargas,08:15,\r\n+\r\n"
+                }
+            ],
+            "date": 1774218411986,
+            "name": "Commit-0",
+            "content": "1234567,Juan Perez,08:30,15:45\r\n7654321,Maria Lopez,09:00,16:30\r\n9876543,Carlos Garcia,07:45,14:20\r\n4567890,Ana Martinez,10:00,17:00\r\n3456789,Luis Rodriguez,08:00,13:45\r\n6543210,Sofia Hernandez,09:30,15:00\r\n2345678,Andres Torres,11:00,18:30\r\n8901234,Valentina Diaz,07:30,14:00\r\n5432109,Sebastian Reyes,10:30,16:45\r\n1098765,Camila Vargas,08:15,"
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+1234567,Juan Perez,08:30,15:45
+7654321,Maria Lopez,09:0,16:30
+9876543,Carlos Garcia,07:45,14:20
+4567890,Ana Martinez,10:0,17:0
+3456789,Luis Rodriguez,08:0,13:45
+6543210,Sofia Hernandez,09:30,15:0
+2345678,Andres Torres,11:0,18:30
+8901234,Valentina Diaz,07:30,14:0
+5432109,Sebastian Reyes,10:30,16:45
+1098765,Camila Vargas,08:15,04:30
